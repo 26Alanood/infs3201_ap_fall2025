@@ -1,0 +1,11 @@
+{
+  "name": "infs3201_a2_solution",
+  "version": "1.0.0",
+  "description": "Assignment 2 (3-tier, multi-user) \u2013 simple commented version, no npm deps",
+  "type": "commonjs",
+  "main": "presentation.js",
+  "scripts": {
+    "start": "node presentation.js"
+  },
+  "dependencies": {}
+}
